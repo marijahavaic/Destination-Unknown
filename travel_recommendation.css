@@ -283,3 +283,50 @@ small {
   color: #3d5b68;
   margin-top: 20px;
 }
+
+.about-us_our-story {
+  background-color: #fdc149;
+  /* height: 300px; */
+  margin-top: -20px;
+}
+
+.about-us_our-story {
+  display: flex;
+  flex-direction: row;
+  padding: 20px;
+}
+
+.img-container {
+  width: 50%;
+}
+
+.img-container img {
+  width: 100%;
+}
+
+.our-story_summary {
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  margin-left: 50px;
+}
+
+.about-us_our-story h1 {
+  font-family: "Boston Angel", Georgia, serif;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  color: #0b3a50;
+  margin-bottom: 20px;
+}
+
+.about-us_our-story p {
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  color: #3d5b68;
+  text-align: left;
+}
