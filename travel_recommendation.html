@@ -15,6 +15,7 @@
   <body>
     <nav>
       <div class="logo">
+        <img src="./images/logo.svg" alt="logo" />
         <h1>Destination Unknown</h1>
       </div>
       <div class="links-container">
@@ -24,10 +25,17 @@
       </div>
 
       <div class="search-container">
-        <input type="text" placeholder="Enter a destination or keyword" />
+        <div class="input-wrapper">
+          <span class="search-icon">⌕</span>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Enter a destination or keyword"
+          />
+        </div>
 
-        <button id="searchBtn">Search</button>
-        <button id="resetBtn">Clear</button>
+        <button id="searchBtn">Search →</button>
+        <button id="resetBtn">Reset</button>
       </div>
     </nav>
 
