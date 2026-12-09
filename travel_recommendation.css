@@ -171,6 +171,12 @@ a {
   padding: 0 10px;
 }
 
+p {
+  font-family: "DM Sans", sans-serif;
+  font-size: 1rem;
+  color: #546d76;
+}
+
 .search-container {
   display: flex;
   align-items: center;
@@ -219,4 +225,42 @@ input:focus {
 #searchBtn {
   background: #fdc149;
   color: #3d5b68;
+}
+
+.hero-section {
+  width: 100%;
+  height: 50vh;
+  background-image: url("./images/hero.svg");
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.hero-section_summary {
+  display: flex;
+  flex-direction: column;
+  margin: 150px;
+}
+
+.hero-section_title {
+  font-family: "Boston Angel", Georgia, serif;
+  font-size: 54px;
+  display: flex;
+  align-items: center;
+  color: #3d5b68;
+  margin-bottom: 20px;
+}
+
+.hero-section_btn {
+  margin-top: 20px;
+  max-width: 200px;
+  background: #fdc149;
+  color: #3d5b68;
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border-color: inherit;
+  border-style: none;
 }
